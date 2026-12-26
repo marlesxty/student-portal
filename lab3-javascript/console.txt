@@ -1,0 +1,14 @@
+validateLogin("", ""): Заполните оба поля
+validateLogin("ivanov", "wrong"): Неверный логин или пароль
+validateLogin("ivanov", "student123"): Добро пожаловать!
+getGradesBySemester(grades, 3): [{"subject":"Проектирование интерфейсов","semester":3,"grade":5},{"subject":"Базы данных","semester":3,"grade":4},{"subject":"Веб-технологии","semester":3,"grade":5}]
+getAverageGrade(grades): 4.36
+getAverageGradeBySemester(grades, 1): 4.67
+getBestSubject(grades): {"subject":"Информатика","semester":1,"grade":5}
+getYearGrade(grades, 1): {"year":1,"average":4.17,"final":4}
+getYearGrade(grades, 2): {"year":2,"average":4.6,"final":5}
+getAverageGradeArrow(grades): 4.36
+filter, только пятёрки: [{"subject":"Информатика","semester":1,"grade":5},{"subject":"Основы программирования","semester":1,"grade":5},{"subject":"Проектирование интерфейсов","semester":3,"grade":5},{"subject":"Веб-технологии","semester":3,"grade":5},{"subject":"Алгоритмы и структуры данных","semester":4,"grade":5}]
+map, названия предметов: ["Математический анализ","Информатика","Основы программирования","Физика","Дискретная математика","Операционные системы","Проектирование интерфейсов","Базы данных","Веб-технологии","Компьютерные сети","Алгоритмы и структуры данных"]
+"5" === 5: false
+"5" == 5: true
