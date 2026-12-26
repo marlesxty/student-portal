@@ -10,17 +10,19 @@
 
 ## Лабораторные работы
 
-| ЛР | Материалы | Результат |
+В первом столбце открываются отчёты со скриншотами, домашними заданиями и ответами на контрольные вопросы.
+
+| Отчёт | Материалы | Результат |
 | --- | --- | --- |
-| 1 | [Окружение и первая страница](lab1-environment/) | [Страница](evidence/01-environment.png) |
-| 2 | [HTML и CSS](lab2-html-css/) | [Профиль на телефоне](evidence/02-profile-375.png) |
-| 3 | [Функции JavaScript](lab3-javascript/) | [Вывод консоли](lab3-javascript/console.txt) |
-| 4 | [DOM и события](lab4-dom-events/) | [Проверка формы](evidence/04-error.png) |
-| 5 | [React и Vite](react-app/) | [Вход](evidence/05-login.png) |
-| 6 | [Локальное состояние](react-app/src/pages/Practice.jsx) | [Трекер](evidence/06-local.png) |
-| 7 | [Хранилище Zustand](react-app/src/store/portal.js) | [Задачи](evidence/07-tasks.png) |
-| 8 | [Маршрутизация](react-app/src/App.jsx) | [Страница 404](evidence/08-404.png) |
-| 9 | [Сервер и API](mock-server/) | [Ответы API](api.json) |
+| [ЛР 1](lab1-environment/) | [Окружение и первая страница](lab1-environment/) | [Страница](lab1-environment/lab1-devtools.png) |
+| [ЛР 2](lab2-html-css/) | [HTML и CSS](lab2-html-css/) | [Профиль на телефоне](evidence/02-profile-375.png) |
+| [ЛР 3](lab3-javascript/) | [Функции JavaScript](lab3-javascript/) | [Консоль](lab3-javascript/lab3-console-dz.png) |
+| [ЛР 4](lab4-dom-events/) | [DOM и события](lab4-dom-events/) | [Проверка формы](evidence/04-error.png) |
+| [ЛР 5](lab5-react/) | [React и Vite](react-app/) | [Вход](evidence/05-login.png) |
+| [ЛР 6](lab6-state/) | [Локальное состояние](react-app/src/pages/Practice.jsx) | [Трекер](evidence/06-local.png) |
+| [ЛР 7](lab7-zustand/) | [Хранилище Zustand](react-app/src/store/portal.js) | [Задачи](evidence/07-tasks.png) |
+| [ЛР 8](lab8-router/) | [Маршрутизация](react-app/src/App.jsx) | [Страница 404](evidence/08-404.png) |
+| [ЛР 9](lab9-api/) | [Сервер и API](mock-server/) | [Ответы API](api.json) |
 
 ## Как запустить
 
